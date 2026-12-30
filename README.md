@@ -4,20 +4,20 @@
 Invoke either of the following commands if the formula is hosted at GitHub
 
 ```sh
-$ brew install tchlyah/couchmove/<formula>
+$ brew install tayebchlyah/couchmove/<formula>
 ```
 
 Or
 
 ```sh
-$ brew tap tchlyah/couchmove
+$ brew tap tayebchlyah/couchmove
 $ brew install <formula>
 ```
 
 Invoke the following command if the formula is *not* hosted at GitHub
 
 ```sh
-brew tap tchlyah/homebrew-couchmove 
+brew tap tayebchlyah/homebrew-couchmove https://github.com/tayebchlyah/homebrew-couchmove.git
 brew install <formula>
 ```
 
@@ -25,20 +25,20 @@ brew install <formula>
 Invoke either of the following commands if the cask is hosted at GitHub
 
 ```sh
-$ brew install --cask tchlyah/couchmove/<cask>
+$ brew install --cask tayebchlyah/couchmove/<cask>
 ```
 
 Or
 
 ```sh
-$ brew tap tchlyah/couchmove
+$ brew tap tayebchlyah/couchmove
 $ brew install --cask <cask>
 ```
 
 Invoke the following command if the cask is *not* hosted at GitHub
 
 ```sh
-brew tap tchlyah/homebrew-couchmove 
+brew tap tayebchlyah/homebrew-couchmove https://github.com/tayebchlyah/homebrew-couchmove.git
 brew install --cask <formula>
 ```
 
